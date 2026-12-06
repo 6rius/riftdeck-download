@@ -1,6 +1,6 @@
 {
-    "version":  "0.4.4",
+    "version":  "0.4.5",
     "url":  "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256":  "06e9316cedd752addf131b7457effb663fe5c2a83e49d5d95d7fdb977a6288c7",
-    "notes":  "Plus léger en arrière-plan : moins de mémoire et de CPU, priorité basse, pas de bulle par-dessus un jeu en plein écran. RiftDeck ne bloque plus quand League est fermé."
+    "sha256":  "502bf0b5375781671c3fb3d58fbc7a848db53729328e67be053043f06ee61f24",
+    "notes":  "Nouveau : bouton « Importer une police » (Textes) pour mettre la police de ton choix sur tes overlays LoL et Spotify."
 }
