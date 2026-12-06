@@ -1,6 +1,6 @@
-{
-    "version":  "0.3.2",
+﻿{
+    "version":  "0.4.4",
     "url":  "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256":  "3f9f43458b6d8506336433c77a70adbc359f0295a9df93fbb0ec66a9f6a81e8f",
-    "notes":  "Nouveau bouton « Mettre en arrière-plan » : RiftDeck se range près de l\u0027horloge et continue de tourner."
+    "sha256":  "06e9316cedd752addf131b7457effb663fe5c2a83e49d5d95d7fdb977a6288c7",
+    "notes":  "Plus léger en arrière-plan : moins de mémoire et de CPU, priorité basse, pas de bulle par-dessus un jeu en plein écran. RiftDeck ne bloque plus quand League est fermé."
 }
