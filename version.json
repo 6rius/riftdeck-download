@@ -1,6 +1,6 @@
 {
-    "version": "0.4.7",
+    "version": "0.4.9",
     "url": "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256": "67eb451b17bd818a7ed5c043f797540ef321e6de9525cc7f20615a7b2690b9b8",
-    "notes": "Nouveau look pour les réglages, comme sur le site. Nouveau : la catégorie Maîtrise dans tes boîtes LoL, et le cadre se redimensionne avec son contenu."
+    "sha256": "3c982f6e80c37b213512ec09ad1b66906c67a7841d4b55697d15f9994b5ab48e",
+    "notes": "Nouveau logo. Dans l'aperçu des réglages, une petite croix sur chaque bulle la masque d'un clic (Annuler la remet)."
 }
