@@ -1,6 +1,6 @@
 {
-    "version":  "0.4.5",
-    "url":  "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256":  "502bf0b5375781671c3fb3d58fbc7a848db53729328e67be053043f06ee61f24",
-    "notes":  "Nouveau : bouton « Importer une police » (Textes) pour mettre la police de ton choix sur tes overlays LoL et Spotify."
+    "version": "0.4.7",
+    "url": "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
+    "sha256": "67eb451b17bd818a7ed5c043f797540ef321e6de9525cc7f20615a7b2690b9b8",
+    "notes": "Nouveau look pour les réglages, comme sur le site. Nouveau : la catégorie Maîtrise dans tes boîtes LoL, et le cadre se redimensionne avec son contenu."
 }
