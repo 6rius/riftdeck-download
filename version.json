@@ -1,6 +1,6 @@
 {
-    "version": "0.4.11",
+    "version": "0.4.12",
     "url": "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256": "8d9c006d2aa5e951a8f3b20e13b3d955a46e1b160f05f9a9361e86876b5ef3cb",
-    "notes": "Nouveau : présence Discord (ton rang, ta session, tes 5 dernières games en cases et un bouton pour te regarder en live). Nouvelle petite fenêtre. Plus d'éléments masquables avec la croix dans l'aperçu."
+    "sha256": "9b79feff0130d24ede6b439e08a4c4ea004ff9c5845a70a0805be1f916b1ec5d",
+    "notes": "Nouveau : une case « Démarrer avec OBS ou Streamlabs » dans la petite fenêtre. RiftDeck se lance tout seul quand tu ouvres ton logiciel de stream."
 }
