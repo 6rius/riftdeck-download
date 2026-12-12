@@ -1,6 +1,6 @@
 {
-    "version": "0.4.12",
+    "version": "0.4.13",
     "url": "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256": "9b79feff0130d24ede6b439e08a4c4ea004ff9c5845a70a0805be1f916b1ec5d",
-    "notes": "Nouveau : une case « Démarrer avec OBS ou Streamlabs » dans la petite fenêtre. RiftDeck se lance tout seul quand tu ouvres ton logiciel de stream."
+    "sha256": "5587813e56dd0d714a79f13419a7631405e48aa4833e3d2b7a1262830b72f3b6",
+    "notes": "Carte Discord : le logo à gauche est recadré, son texte n'est plus coupé par la bulle du champion."
 }
