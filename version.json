@@ -1,6 +1,6 @@
 {
-    "version": "0.4.10",
+    "version": "0.4.11",
     "url": "https://github.com/6rius/riftdeck-download/raw/main/RiftDeck.zip",
-    "sha256": "8c01b213a77fcc3b02c1cbbd7aea2cac39195cada2379ff85c6ae796a7da51cd",
-    "notes": "Mises à jour plus fiables : plus d'erreur « fichier abîmé » quand une nouvelle version sort pendant l'installation. Nouveau logo et croix pour masquer une bulle dans l'aperçu."
+    "sha256": "8d9c006d2aa5e951a8f3b20e13b3d955a46e1b160f05f9a9361e86876b5ef3cb",
+    "notes": "Nouveau : présence Discord (ton rang, ta session, tes 5 dernières games en cases et un bouton pour te regarder en live). Nouvelle petite fenêtre. Plus d'éléments masquables avec la croix dans l'aperçu."
 }
